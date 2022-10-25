@@ -34,7 +34,7 @@ Block|5.0%|526 - 575
 Crit|5.0%|576 - 625
 Hit|37.5%|626 - 1000
 
-In this example, one random roll with a possible range of 1 to 1000 is done on the server. The result of this roll is then compared against the ranges in the table to determine the outcome of the swing. The table is ordered by the precedence of the outcomes, which means that increasing higher precedence outcomes will reduce lower precedence outcomes and eventually push them out of the table completely, to maintain a total range of 1 - 1000. To illustrate this, let's imagine the hypothetical boss uses a Shield Block ability which increases their block chance by 100%; the attack table would then look this like:
+In this example, one random roll with a possible range of 1 to 1000 is done on the server. The result of this roll is then compared against the ranges in the table to determine the outcome of the swing. The table is ordered by the precedence of the outcomes, which means that increasing higher precedence outcomes will reduce lower precedence outcomes and eventually push them out of the table completely, to maintain a total range of 1 - 1000. To illustrate this, let's imagine the hypothetical boss uses a Shield Block ability which increases their block chance by 100%; the attack table would then look like this:
 
 Outcome|Chance|Roll range
 :--|--:|--:
