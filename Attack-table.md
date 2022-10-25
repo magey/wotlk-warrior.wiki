@@ -11,6 +11,7 @@
   * [Glance damage penalty](#2-glance-damage-penalty)
 - [Block](#block)
 - [Critical Strike](#critical-strike)
+- [Crushing Blows](#crushing-blows)
 - [Summary](#summary)
 
 # Preface
@@ -159,7 +160,7 @@ Rating|Skill|Reduction|Description
 
 # Glance
 
-Glancing blow formulas are different from vanilla and identical to BCC for both chance and damage penalty:
+Glancing blow formulas are different from vanilla but identical to BCC for both chance and damage penalty:
 
 ###  1. Glance Chance
 
@@ -250,6 +251,12 @@ Skill-diff-based crit modifier in table form:
 Additionally, when fighting +3 level mobs there's a flat **-1.8%** suppression placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that gives crit rating through `Equip:` effects, buffs that increase you crit rating or chance like Rampage or Leader of the Pack, and consumables such as crit rating food. It does not include crit gained indirectly through Agility, neither base Agility nor Agility from gear.
 
 If you don't have any crit from auras you are not affected by this, but still affected by the -3% modifier due to skill/defense difference described in the table above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 80, putting your total crit modifier against +3 level mobs at **-4.8%**.
+
+# Crushing Blows
+
+A crushing blow is an attack that can only be performed by a creature on a player and deals 150% the damage of a normal attack. The condition for a creature to perform a crushing blow before WotLK was a weapon skill/defense difference larger than 15, with the player defense for the purpose of this calculation capped at level*5, translating to a mob 3 levels higher (ignoring non maxed-out player defense). Due to this behavior crushing blows were a concern in previous expansions since all boss mobs are +3 levels.
+
+In WotLK the condition was changed and now requires a weapon skill/defense difference of **20 points**, meaning a mob 4 levels higher, and so crushing blows are largely irrelevant in WotLK for all practical purposes. You might still encounter them while leveling or with severly underskill base defense, but during normal play at level 80 vs level 83 mobs with maxed defense (400/400) they will never occur.
 
 # Summary
 
