@@ -254,9 +254,9 @@ If you don't have any crit from auras you are not affected by this, but still af
 
 # Crushing Blows
 
-A crushing blow is an attack that can only be performed by a creature on a player and deals 150% the damage of a normal attack. The condition for a creature to perform a crushing blow before WotLK was a weapon skill/defense difference larger than 15, with the player defense for the purpose of this calculation capped at level*5, translating to a mob 3 levels higher (ignoring non maxed-out player defense). Due to this behavior crushing blows were a concern in previous expansions since all boss mobs are +3 levels.
+A crushing blow is an attack that can only be performed by a creature on a player and deals 150% the damage of a normal attack. The condition for a creature to perform a crushing blow before WotLK was a weapon skill/defense difference larger than 15, with the player defense for the purpose of this calculation capped at level*5, translating to a mob 3 levels higher (ignoring non maxed-out player defense). Due to this behavior crushing blows were a concern in previous expansions as all boss mobs are +3 levels.
 
-In WotLK the condition was changed and now requires a weapon skill/defense difference of **20 points**, meaning a mob 4 levels higher, and so crushing blows are largely irrelevant in WotLK for all practical purposes. You might still encounter them while leveling or with severly underskill base defense, but during normal play at level 80 vs level 83 mobs with maxed defense (400/400) they will never occur.
+In WotLK the condition was changed and now requires a weapon skill/defense difference of **20 points**, meaning a mob 4 levels higher, and so crushing blows are largely irrelevant in WotLK for all practical purposes. You might still encounter them while leveling or with severly underskilled base defense, but during normal play at level 80 vs level 83 mobs with maxed defense (400/400) they will never occur.
 
 # Summary
 
