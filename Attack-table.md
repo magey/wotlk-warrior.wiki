@@ -154,6 +154,8 @@ Rating|Skill|Reduction|Description
 369|45|11.25%|Parry cap vs. 83 with Orc/Dwarf racial and 3/3 Vitality
 386|47|11.75%|Parry cap vs. 83 with Human racial and 3/3 Vitality
 410|50|12.50%|Parry cap vs. 83 with 3/3 Vitality
+419|51|12.75%|Parry cap vs. 83 with Orc/Dwarf racial
+435|53|13.25%|Parry cap vs. 83 with Human racial
 460|56|14.00%|Parry cap vs. 83
 
 **Note:** The skill values in the table above are the values required *on top* of the other sources of Expertise/-Dodge% listed in the Description column; e.g. if you're an Orc with 2/2 Weapon Mastery you will have 5 Expertise on your character sheet from your racial, Weapon Mastery will not show because it gives straight -Dodge%, and you will need an additional 13 expertise skill for 18 skill total to be dodge capped vs. 83 mobs/bosses.
