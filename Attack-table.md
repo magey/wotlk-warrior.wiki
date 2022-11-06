@@ -135,7 +135,7 @@ Mob parry chance in table form:
 
 # Expertise
 
-Expertise is a stat introduced in the Burning Crusade which reduces the chance for your attacks to be dodged or parried, unaffected by level or skill/defense differences. Each point of Expertise **skill** reduces dodge/parry chance by 0.25%, and every ~8.1974973675 Expertise **rating** gives you 1 Expertise **skill** at level 80. Note that currently, the conversion from rating to skill is done in whole skill points, meaning that any fractional part is rounded down; e.g. if you have 163 expertise rating which translates to ~19.8841174 expertise skill, you will effectively gain only 19 expertise skill from it. This truncation behavior in WotLKC is apparently [not true to original WotLK](https://github.com/magey/wotlk-warrior/issues/25) so it might change in a future patch.
+Expertise is a stat introduced in the Burning Crusade which reduces the chance for your attacks to be dodged or parried, unaffected by level or skill/defense differences. Each point of Expertise **skill** reduces dodge/parry chance by `0.25%`, and every `~8.1974973675` Expertise **rating** gives you 1 Expertise **skill** at level 80. Note that currently, the conversion from rating to skill is done in whole skill points, meaning that any fractional part is rounded down; e.g. if you have 163 expertise rating which translates to `~19.8841174` expertise skill, you will effectively gain only 19 expertise skill from it. This truncation behavior in WotLKC is apparently [not true to original WotLK](https://github.com/magey/wotlk-warrior/issues/25) so it might change in a future patch.
 
 Some interesting expertise values at level 80:
 
